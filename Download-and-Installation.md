@@ -7,4 +7,4 @@
 - Select the **.gmez** file from the unzipped file
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Android Studio)
+[**NEXT &nbsp;→**](Using the SDK)
