@@ -9,8 +9,8 @@ Info log
 Short messages will be output when enabled explaining when some action is being performed by the SDK. Sometimes cropping text / values to make it more readable.
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
-``` c++
-EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledInfoLog, true);
+``` lua
+ga_setEnabledInfoLog(true);
 ```
 
 ``` ShellSession
@@ -24,8 +24,8 @@ Verbose Log
 Console output when each event is added (all fields) in JSON string format. This is the data being submitted to the GA servers for each event.
 
 Enable verbose log when troubleshooting events.
-``` c++
-EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledVerboseLog, true);
+``` lua
+ga_setEnabledVerboseLog(true);
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
