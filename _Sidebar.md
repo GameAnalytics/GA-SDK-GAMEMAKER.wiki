@@ -2,9 +2,6 @@
 SETUP
 ----------------------------------
 - [Download and Installation](Download and Installation)
-- [Configure Android Studio](Configure Android Studio)
-- [Configure XCode](Configure XCode)
-- [Configure Visual Studio](Configure Visual Studio)
 
 INITIALIZE SDK
 ----------------------------------
