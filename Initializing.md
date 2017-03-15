@@ -9,7 +9,8 @@ ga_initialize("[game key]", "[secret key]");
 > Don't have any keys yet?<br>
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+&nbsp;
+
 Below is a common example of the code placed in the **Creation code** of a room.
 
 ``` lua  
@@ -44,5 +45,6 @@ ga_configureBuild("0.10");
 ga_initialize("[game key]", "[secret key]");
 ```
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](About Events)
