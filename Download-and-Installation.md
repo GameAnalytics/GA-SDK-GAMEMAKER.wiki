@@ -7,5 +7,5 @@
 - Select the **.gmez** file from the unzipped file
 - Right-click on the newly imported extension and click on **Import Resources** and click on **Import All** in the import pop-up window
 
-<br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+&nbsp;
+[**NEXT &nbsp;→**](Using-the-SDK)
