@@ -47,4 +47,4 @@ ga_initialize("[game key]", "[secret key]");
 
 &nbsp;
 
-[**NEXT &nbsp;→**](About Events)
+[**NEXT &nbsp;→**](About-Events)
