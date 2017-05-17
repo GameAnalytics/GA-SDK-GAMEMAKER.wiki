@@ -8,8 +8,8 @@
 - Right-click on the newly imported extension and click on **Import Resources** and click on **Import All** in the import pop-up window
 
    
-
-**NOTE: (Android users only)** Make sure you have **Google Play Services 9.4.0** installed through the Android SDK Manager or else you will get compile errors like this:
+ℹ️     
+> NOTE: (Android users only)** Make sure you have **Google Play Services 9.4.0** installed through the Android SDK Manager or else you will get compile errors like this:
 
 ```
 Could not find com.google.android.gms:play-services-base:9.4.0 
