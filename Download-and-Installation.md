@@ -15,5 +15,10 @@
 Could not find com.google.android.gms:play-services-base:9.4.0 
 ```
 
+### Gamemaker Studio 2
+To download GameAnalytics SDK for Gamemaker Studio 2 go to marketplace:
+
+https://marketplace.yoyogames.com/assets/5179/gameanalytics
+
 &nbsp;
 [**NEXT &nbsp;→**](Using-the-SDK)
